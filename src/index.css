@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+.darkBody{
+background-color: rgb(10, 10, 34);
+}
+
+
+.darkTodo{
+background-color: rgb(4, 4, 54);
+}   
+
+.darkBtn{
+    background-color: #1f2937;
+    color: white;
+    border: 1px solid #374151; 
+}
